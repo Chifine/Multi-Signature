@@ -170,6 +170,4 @@ All major failure states are managed through clearly defined error codes:
 This smart contract is released under the **MIT License**.
 Use and modify freely with attribution.
 
----
 
-Would you like me to make this README formatted for GitHub (with code blocks, headings, and proper markdown spacing for readability)?
